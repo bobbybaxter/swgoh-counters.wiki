@@ -10,6 +10,6 @@ This reference guide was initially built with the data from the [TW/GA Counters 
 To keep this guide current, SWGOH Counters is allowing content submissions from players like you!
 
 ## How can I contribute?
-If you see any mistakes that need correcting or information not provided in SWGOH Counters, submit it [here](https://docs.google.com/forms/d/e/1FAIpQLSetDRLSGQHCNcw1iCKhNbmouBiOg1dseSBERJNGR5OORFx-lQ/viewform?embedded=true).
-
-You can also check our list of [Content Needed](https://github.com/bobbybaxter/swgoh-counters/wiki/Content-Needed), to help ensure this guide is complete.
+- Check our list of [Content Needed](https://github.com/bobbybaxter/swgoh-counters/wiki/Content-Needed), to help ensure this guide is complete.
+- Check our [to-do list](https://github.com/bobbybaxter/swgoh-counters/issues?page=1&q=is%3Aissue+is%3Aopen) and leave a comment to help answer questions or point us in the right direction for requested content.
+- [Submit a ticket](https://docs.google.com/forms/d/e/1FAIpQLSetDRLSGQHCNcw1iCKhNbmouBiOg1dseSBERJNGR5OORFx-lQ/viewform?embedded=true) if you see any mistakes or can provide any help or content not covered above.
