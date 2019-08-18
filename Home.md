@@ -11,3 +11,5 @@ To keep this guide current, SWGOH Counters is allowing content submissions from 
 
 ## How can I contribute?
 If you see any mistakes that need correcting or information not provided in SWGOH Counters, submit it [here](https://docs.google.com/forms/d/e/1FAIpQLSetDRLSGQHCNcw1iCKhNbmouBiOg1dseSBERJNGR5OORFx-lQ/viewform?embedded=true).
+
+You can also check our list of [Content Needed](https://github.com/bobbybaxter/swgoh-counters/wiki/Content-Needed), to help ensure this guide is complete.
