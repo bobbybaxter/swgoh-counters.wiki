@@ -1,4 +1,4 @@
-### September 1, 2019
+### September 2, 2019
 - added description for:
   - Sith Triumvirate counter to Old Republic (Carth)
   - Ewoks as a counter to Old Republic (Carth)
