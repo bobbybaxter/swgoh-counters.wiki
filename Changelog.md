@@ -29,5 +29,7 @@
   - Resistance (JTR) as a counter to Qi'ra L
   - Bounty Hunters (Jango L) counter to Qi'ra L
 
+- removed incorrect description for Imperial Troopers as a counter to First Order (KRU)
+
 ### August 31, 2019
 - fixed Rex/Wampa typo
