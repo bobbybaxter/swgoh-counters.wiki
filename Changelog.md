@@ -1,3 +1,7 @@
+### September 10, 2019
+- downgraded Nest (Solo) as a counter to Clones (Shaak Ti L) from a hard counter to a soft counter due to the Clones rework.  Rex's new ability now seems strong enough to finish Nest off.
+- fixed a typo in Nightsisters (Talzin L w/ Acolyte) vs. Jedi (Bastila L) counter
+
 ### September 2, 2019
 - added description for:
   - Sith Triumvirate counter to Old Republic (Carth)
