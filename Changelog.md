@@ -1,6 +1,14 @@
 ### September 10, 2019
 - downgraded Nest (Solo) as a counter to Clones (Shaak Ti L) from a hard counter to a soft counter due to the Clones rework.  Rex's new ability now seems strong enough to finish Nest off.
 - fixed a typo in Nightsisters (Talzin L w/ Acolyte) vs. Jedi (Bastila L) counter
+- added substitutions for Clones (Shaak Ti L)
+- added a counter strategy for Clones (Shaak Ti L)
+- added the following counters:
+  - Sith (Maul L) as a counter to Resistance (JTR w/ Droids)
+  - Geonosians as a counter to Clones (Shaak Ti L)
+  - Rebels (CLS Quad) as a counter to Clones (Shaak Ti L)
+  - Resistance (JTR L) as a counter to Clones (Shaak Ti L)
+  - Sith Triumvirate as a counter to Clones (Shaak Ti L)
 
 ### September 2, 2019
 - added description for:
