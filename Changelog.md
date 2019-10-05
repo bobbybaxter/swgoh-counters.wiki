@@ -1,3 +1,26 @@
+### October 4, 2019
+- added the following counters:
+  - Clones (Shaak Ti L) as a counter to Bounty Hunters (Bossk L)
+  - Clones (Shaak Ti L) as a counter to Bounty Hunters (Jango L)
+  - Clones (Shaak Ti L) as a counter to EP L
+  - Clones (Shaak Ti L) as a counter to First Order
+  - Clones (Shaak Ti L) as a counter to Imperial Troopers
+  - Clones (Shaak Ti L) as a counter to Jedi (Bastila)
+  - Clones (Shaak Ti L) as a counter to Sith Empire (w/o Malak)
+  - Clones (Shaak Ti L) as a counter to Sith Triumvirate
+  - Clones (Shaak Ti L) as a counter to Qi'ra
+  - Galactic Republic as a counter to Clones (Shaak Ti L)
+  - Jedi (Revan L) as a counter to Clones (Shaak Ti L)
+  - Separatist Droids as a counter to Clones (Shaak Ti L)
+- added the following substitutions:
+  - Wat Tambor for Qi'ra L
+  - Wat Tambor for Separatist Droids
+- downgraded the following counters from hard to soft:
+  - Geonosians as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
+- removed the following counters:
+  - EP L as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
+  - Sith Triumvirate as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
+
 ### September 10, 2019
 - downgraded Nest (Solo) as a counter to Clones (Shaak Ti L) from a hard counter to a soft counter due to the Clones rework.  Rex's new ability now seems strong enough to finish Nest off.
 - fixed a typo in Nightsisters (Talzin L w/ Acolyte) vs. Jedi (Bastila L) counter
