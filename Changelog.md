@@ -12,13 +12,22 @@
   - Galactic Republic as a counter to Clones (Shaak Ti L)
   - Jedi (Revan L) as a counter to Clones (Shaak Ti L)
   - Separatist Droids as a counter to Clones (Shaak Ti L)
+  - Separatists (Nute L) as a counter to Geonosians
 - added the following substitutions:
   - Wat Tambor for Qi'ra L
   - Wat Tambor for Separatist Droids
-- downgraded the following counters from hard to soft:
+- demoted the following counters from hard to soft:
   - Geonosians as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
+- promoted the following counters from soft to hard:
+  - Geonosians as a counter to Rebels (CLS Quad)
+  - Geonosians as a counter to Jedi (Bastila)
+  - Geonosians as a counter to Resistance (JTR L)
+  - Geonosians as a counter to Bounty Hunters (Bossk L)
+  - Geonosians as a counter to Bounty Hunters (Jango L) 
 - removed the following counters:
+  - Enfys Nest (Solo) as a counter to Geonosians (due to Geonosians rework)
   - EP L as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
+  - Resistance (JTR L w/ Holdo) as a counter to Geonosians (due to Geonosians rework)
   - Sith Triumvirate as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
 
 ### September 10, 2019
