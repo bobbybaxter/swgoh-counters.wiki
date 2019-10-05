@@ -21,11 +21,11 @@
 - demoted the following counters from hard to soft:
   - Geonosians as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
 - promoted the following counters from soft to hard:
-  - Geonosians as a counter to Rebels (CLS Quad)
-  - Geonosians as a counter to Jedi (Bastila)
-  - Geonosians as a counter to Resistance (JTR L)
   - Geonosians as a counter to Bounty Hunters (Bossk L)
   - Geonosians as a counter to Bounty Hunters (Jango L) 
+  - Geonosians as a counter to Jedi (Bastila)
+  - Geonosians as a counter to Rebels (CLS Quad)
+  - Geonosians as a counter to Resistance (JTR L)
 - removed the following counters:
   - Enfys Nest (Solo) as a counter to Geonosians (due to Geonosians rework)
   - EP L as a counter to Clones (Shaak Ti L) (due to clones/501st rework)
