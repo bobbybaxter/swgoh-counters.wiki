@@ -10,6 +10,5 @@ This reference guide was initially built with the data from the [TW/GA Counters 
 To keep this guide current, SWGOH Counters is allowing content submissions from players like you!
 
 ## How can I contribute?
+- Let us know on [Discord](https://discord.gg/eCnE48h) if you see any mistakes or can provide any help or content not covered above.
 - Consider supporting us through [Patreon](http://patreon.com/saiastrange).
-- [Submit a ticket](https://docs.google.com/forms/d/e/1FAIpQLSetDRLSGQHCNcw1iCKhNbmouBiOg1dseSBERJNGR5OORFx-lQ/viewform?embedded=true) if you see any mistakes or can provide any help or content not covered above.
-- Check our [to-do list](https://github.com/bobbybaxter/swgoh-counters/issues?page=1&q=is%3Aissue+is%3Aopen) and leave a comment to help answer questions or point us in the right direction for requested content.
