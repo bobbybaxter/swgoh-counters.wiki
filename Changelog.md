@@ -10,6 +10,8 @@
   - Clones (Shaak Ti L) as a counter to Sith Triumvirate
   - Clones (Shaak Ti L) as a counter to Qi'ra
   - Galactic Republic as a counter to Clones (Shaak Ti L)
+  - Geonosians as a counter to First Order
+  - Geonosians as a counter to Old Republic (Carth L)
   - Jedi (Revan L) as a counter to Clones (Shaak Ti L)
   - Separatist Droids as a counter to Clones (Shaak Ti L)
   - Separatists (Nute L) as a counter to Geonosians
