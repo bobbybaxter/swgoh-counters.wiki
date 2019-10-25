@@ -1,3 +1,15 @@
+### October 25, 2019
+- added the following counter strategies:
+  - Clones (Shaak Ti L) as a counter to EP L
+  - Galactic Republic as a counter to Jedi (Revan L)
+  - Jawas as a counter to Geonosians
+- added the following counters:
+  - Geonosians as a soft counter to Jedi (Revan L)
+- changed the following counters:
+  - Galactic Republic (w/ C-3PO) as a counter to Jedi (Revan L)
+    - to: Galactic Republic as a counter to Jedi (Revan L)
+    - reason: C-3PO will be more commonly used with a CLS or JTR team, and also Barriss Offee is a more reliable squad member since her low speed will accumulate higher Courage (for stronger attacks, and possible 1-shot kills) and she doesn't go into stealth like C-3PO, which is problematic when fighting Grand Master Yoda 
+
 ### October 4, 2019
 - added the following counters:
   - Clones (Shaak Ti L) as a counter to Bounty Hunters (Bossk L)
@@ -5,7 +17,7 @@
   - Clones (Shaak Ti L) as a counter to EP L
   - Clones (Shaak Ti L) as a counter to First Order
   - Clones (Shaak Ti L) as a counter to Imperial Troopers
-  - Clones (Shaak Ti L) as a counter to Jedi (Bastila)
+  - Clones (Shaak Ti L) as a counter to Jedi (Bastila L)
   - Clones (Shaak Ti L) as a counter to Sith Empire (w/o Malak)
   - Clones (Shaak Ti L) as a counter to Sith Triumvirate
   - Clones (Shaak Ti L) as a counter to Qi'ra
