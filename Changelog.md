@@ -1,3 +1,24 @@
+### December 7, 2019
+- added images and character data for General Skywalker, ARC Trooper, and Ki-Adi-Mundi
+- added the following counters
+  - Galactic Republic as a counter to Ewoks
+  - Galactic Republic as a counter to First Order (KRU L)
+  - Galactic Republic (w/ C-3PO) as a counter to 501st (Gen. Skywalker L)
+  - Phoenix as a counter to First Order (KRU L)
+  - Phoenix as a counter to Sith (Maul L)
+  - Rebels (CLS L) as a counter to 501st (Gen. Skywalker L)
+  - Sith Empire (w/ Malak) as a counter to 501st (Gen. Skywalker L)
+  - Sith Triumvirate as a counter to Ewoks
+- added the following counter strategies:
+  - Enfys Nest (solo) as a counter to Phoenix
+  - Jedi (Bastila L) as a counter to Nightsisters (Talzin L)
+  - Jedi (Bastila L) as a counter to Nightsisters (w/ Nest)
+  - Jedi (Revan L) as a counter to Geonosians
+  - Jedi (Revan L) as a counter to Sith Empire (w/o Malak)
+- demoted the following counters from hard to soft:
+  - Jedi (Revan L) as a counter to Geonosians (due to Geonosian rework)
+
+
 ### October 25, 2019
 - added the following counter strategies:
   - Clones (Shaak Ti L) as a counter to EP L
