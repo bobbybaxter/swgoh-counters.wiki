@@ -1,6 +1,82 @@
+### December 16, 2019
+- added images and character data for General Hux and Sith Trooper
+- updated references for Sith Empire Trooper (previously Sith Trooper)
+- added the following 3v3 counters:
+  - Bounty Hunters (Bossk L) as a counter to Nightsisters (Talzin L)
+  - Darth Vader L as a counter to General Kenobi L (w/ Barriss Offee)
+  - Darth Vader L (Geo Killer) as a counter to Geonosians
+  - Droids (Anti-Jedi) as a counter to Jedi (Bastila L)
+  - Empire (Tarkin L) as a counter to Separatists (Nute L)
+  - Empire (Thrawn L) as a counter to Darth Vader L
+  - Empire (Thrawn L) as a counter to Jedi (Bastila L)
+  - Enfys Nest (solo) as a counter to Ewoks
+  - EP L as a counter to Nightsisters (Talzin L)
+  - Ewoks as a counter to First Order (KRU L)
+  - Ewoks as a counter to Phoenix
+  - First Order (Hux L) as a counter to Geonosians
+  - First Order (KRU L) as a counter to Bounty Hunters (Bossk L)
+  - First Order (KRU L) as a counter to Darth Vader L
+  - First Order (KRU L) as a counter to Old Republic (Carth L)
+  - First Order (KRU L) as a counter to Qi'ra L (w/o Nest)
+  - Galactic Republic as a counter to 501st (Gen. Skywalker L)
+  - Galactic Republic as a counter to Geonosians
+  - General Kenobi L (w/ Barriss Offee) as a counter to Rebels (CLS Trio)
+  - General Kenobi L (w/ Wampa) as a counter to Ewoks
+  - Imperial Troopers as a counter to Nightsisters (Talzin L)
+  - Imperial Troopers as a counter to Phoenix
+  - Imperial Troopers as a counter to Rebels (Wiggs)
+  - Jedi (Bastila L) as a counter to EP L
+  - Jedi (Bastila L) as a counter to Old Republic (Carth L)
+  - Jedi (Bastila L) as a counter to Separatist Droids
+  - Jedi (Revan L) as a counter to Sith Empire (w/o Malak)
+  - Magma as a counter to Sith Triumvirate
+  - Nightsisters (Talzin L) as a counter to Qi'ra L (w/o Nest)
+  - Nightsisters (Talzin L) as a counter to Rebels (CLS Trio)
+  - Nightsisters (Talzin L) as a counter to Resistance (JTR w/ Droids)
+  - Nightsisters (Talzin L) as a counter to Sith Empire (w/o Malak)
+  - Old Ben/Wampa as a counter to Rebels (CLS Trio)
+  - Separatist Droids (Non-Grievous L) as a counter to Darth Vader L
+  - Sith Empire (JKR Killer) as a counter to Jedi (Revan L)
+  - Sith Empire (w/o Malak) as a counter to 501st (Gen. Skywalker L)
+  - Sith Empire (w/o Malak) as a counter to EP L (w/ Malak)
+  - Sith Empire (w/o Malak) as a counter to Galactic Republic
+  - Sith Empire (w/o Malak) as a counter to Geonosians
+  - Sith Triumvirate as a counter to Geonosians
+  - Sith Triumvirate as a counter to Nightsisters (Asajj L)
+  - Qi'ra (w/ Nest) as a counter to Jedi (Bastila L)
+  - Qi'ra (w/ Nest and Hoda) as a counter to Ewoks
+  - Qi'ra (w/ Nest and Hoda) as a counter to Rebels (CLS Trio)
+  - Qi'ra (w/ Nest and Hoda) as a counter to Sith Empire (w/o Malak)
+  - Rebels (CLS Trio) as a counter to Darth Vader L
+  - Rebels (CLS Trio) as a counter to Jedi (Revan L)
+  - Rebels (CLS Trio) as a counter to Separatists (Nute L)
+  - Rebels (CLS Trio) as a counter to Sith Empire (w/o Malak)
+  - Rebels (CLS Trio) as a counter to Sith Triumvirate
+  - Rebels (CLS Trio) as a counter to Rex L
+  - Resistance (JTR w/ Droids) as a counter to Bounty Hunters (Bossk L)
+  - Resistance (JTR w/ Droids) as a counter to EP L
+  - Resistance (JTR w/ Droids) as a counter to First Order (KRU L)
+  - Resistance (JTR w/ Droids) as a counter to General Kenobi L (w/ Barriss Offee)
+  - Resistance (JTR w/ Droids) as a counter to Qi'ra L (w/o Nest)
+  - Rex L as a counter to EP L
+  - Rex/Wampa as a counter to EP L
+  - Rex/Wampa as a counter to Ewoks
+  - Rex/Wampa as a counter to Nightsisters (Asajj L)
+  - Rex/Wampa as a counter to Nightsisters (Talzin L)
+  - Rex/Wampa as a counter to Old Republic (Carth L)
+  - Rex/Wampa as a counter to Phoenix
+  - Rex/Wampa as a counter to Rebels (CLS Trio)
+  - Rex/Wampa as a counter to Resistance (JTR w/ Droids)
+  - Rex/Wampa as a counter to Rogue One
+  - Thrawn L (Han + Chewie) as a counter to Sith Empire (w/ Malak)
+  - Wampa (solo) as a counter to Ewoks
+  - Wampa (solo) as a counter to Nightsisters (Asajj L)
+  - Wampa (solo) as a counter to Nightsisters (Talzin L)
+  - Wampa (solo) as a counter to Phoenix
+
 ### December 7, 2019
 - added images and character data for General Skywalker, ARC Trooper, and Ki-Adi-Mundi
-- added the following counters
+- added the following counters:
   - Galactic Republic as a counter to Ewoks
   - Galactic Republic as a counter to First Order (KRU L)
   - Galactic Republic (w/ C-3PO) as a counter to 501st (Gen. Skywalker L)
