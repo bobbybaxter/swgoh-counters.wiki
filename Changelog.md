@@ -1,3 +1,39 @@
+### January 4, 2019
+- added the following 3v3 counter strategies:
+  - Resistance (JTR L w/ Droids) as a counter to First Order (KRU L)
+- added the following 3v3 counters:
+  - Bounty Hunters (Bossk L w/ Boba and Cadd) as a counter to Galactic Republic (w/ Anakin and Ahsoka)
+  - EP L (w/ BSF and SET) as a counter to Galactic Republic 
+  - EP L (w/ BSF and SET) as a counter to Galactic Republic (w/ Anakin and Ahsoka)
+  - Galactic Republic as a counter to Clones (Shaak Ti L)
+  - Galactic Republic as a counter to Ewoks
+  - Galactic Republic (w/ Anakin and Ahsoka) as a counter to Clones (Shaak Ti L)
+  - Geonosians as a counter to Separatists (Nute L)
+  - Jawas as a counter to Geonosians
+  - Jedi (Revan L w/ Ahsoka and Shaak Ti) as a counter to Geonosians (GBA L w/ Poggle and GS)  **This is admittedly an outlier for both teams, but I thought it was worthy of adding since there is currently such little data for 3v3 battles**
+  - Imperial Troopers as a counter to Nightsisters (Asajj L)
+  - Nightsisters (Asajj L w/ Old Daka and Zombie) as a counter to Rebels (CLS Trio)
+  - Nightsisters (Asajj L w/ Old Daka and Zombie) as a counter to Sith Triumvirate
+  - Separatists (Nute L w/ Grievous) as a counter to Old Republic (Carth L)
+  - Qi'ra L (w/ Nest) as a counter to Rogue One (w/ Chaze)
+  - Rebels (Ackbar L) as a counter to Phoenix
+  - Rebels (CLS Trio) as a counter to 501st (Gen. Skywalker L)
+  - Resistance (Finn L) as a counter to Old Republic (Carth L w/ Mission Vao and Zaalbar)
+  - Thrawn L (w/ Shoretrooper and Death Trooper) as a counter to Old Republic (Carth L w/ Mission Vao and Zaalbar)
+- added the following 5v5 counters:
+  - Separatist Droids as a counter to 501st (Gen. Skywalker L)
+- corrected the following records:
+  - duplicate 3v3 record of Resistance (JTR L w/ Droids)
+- removed the following 3v3 counters:
+  - Imperial Troopers as a counter to Nightsisters (Talzin L)
+    - reason: With no healing, Plague stacks up quickly and wipes the team within a few turns.  Instead this team should be used for an Asajj led team.
+- made the following Discord changes:
+  - added 3v3 and 5v5 channels
+  - discontinued the welcome in the general-chat channel
+- updated counter descriptions for the following 5v5 counters:
+  - Resistance (JTR L) as a counter to Rebels (CLS L)
+    - reason: The strategy mentions R2-D2 as if he were in the main team, so I updated it to make it more explicit that he's a sub.  Also, I've updated the name of the CLS team from Rebels (CLS Quad) to Rebels (CLS L) since there is strategy regarding the CLS as a duo of only CLS and Han, a trio when adding Chewy, and a quad when adding C-3PO.
+
 ### December 16, 2019
 - added images and character data for General Hux and Sith Trooper
 - updated references for Sith Empire Trooper (previously Sith Trooper)
@@ -32,7 +68,7 @@
   - Magma as a counter to Sith Triumvirate
   - Nightsisters (Talzin L) as a counter to Qi'ra L (w/o Nest)
   - Nightsisters (Talzin L) as a counter to Rebels (CLS Trio)
-  - Nightsisters (Talzin L) as a counter to Resistance (JTR w/ Droids)
+  - Nightsisters (Talzin L) as a counter to Resistance (JTR L w/ Droids)
   - Nightsisters (Talzin L) as a counter to Sith Empire (w/o Malak)
   - Old Ben/Wampa as a counter to Rebels (CLS Trio)
   - Separatist Droids (Non-Grievous L) as a counter to Darth Vader L
@@ -53,11 +89,11 @@
   - Rebels (CLS Trio) as a counter to Sith Empire (w/o Malak)
   - Rebels (CLS Trio) as a counter to Sith Triumvirate
   - Rebels (CLS Trio) as a counter to Rex L
-  - Resistance (JTR w/ Droids) as a counter to Bounty Hunters (Bossk L)
-  - Resistance (JTR w/ Droids) as a counter to EP L
-  - Resistance (JTR w/ Droids) as a counter to First Order (KRU L)
-  - Resistance (JTR w/ Droids) as a counter to General Kenobi L (w/ Barriss Offee)
-  - Resistance (JTR w/ Droids) as a counter to Qi'ra L (w/o Nest)
+  - Resistance (JTR L w/ Droids) as a counter to Bounty Hunters (Bossk L)
+  - Resistance (JTR L w/ Droids) as a counter to EP L
+  - Resistance (JTR L w/ Droids) as a counter to First Order (KRU L)
+  - Resistance (JTR L w/ Droids) as a counter to General Kenobi L (w/ Barriss Offee)
+  - Resistance (JTR L w/ Droids) as a counter to Qi'ra L (w/o Nest)
   - Rex L as a counter to EP L
   - Rex/Wampa as a counter to EP L
   - Rex/Wampa as a counter to Ewoks
@@ -66,7 +102,7 @@
   - Rex/Wampa as a counter to Old Republic (Carth L)
   - Rex/Wampa as a counter to Phoenix
   - Rex/Wampa as a counter to Rebels (CLS Trio)
-  - Rex/Wampa as a counter to Resistance (JTR w/ Droids)
+  - Rex/Wampa as a counter to Resistance (JTR L w/ Droids)
   - Rex/Wampa as a counter to Rogue One
   - Thrawn L (Han + Chewie) as a counter to Sith Empire (w/ Malak)
   - Wampa (solo) as a counter to Ewoks
@@ -147,7 +183,7 @@
 - added substitutions for Clones (Shaak Ti L)
 - added a counter strategy for Clones (Shaak Ti L)
 - added the following counters:
-  - Sith (Maul L) as a counter to Resistance (JTR w/ Droids)
+  - Sith (Maul L) as a counter to Resistance (JTR L w/ Droids)
   - Geonosians as a counter to Clones (Shaak Ti L)
   - Rebels (CLS Quad) as a counter to Clones (Shaak Ti L)
   - Resistance (JTR L) as a counter to Clones (Shaak Ti L)
@@ -181,7 +217,7 @@
   - Nightsisters (Talzin L) counter to Old Republic (Carth)
   - Bounty Hunters (Bossk L) counter to Nightsisters (Talzin L)
   - Imperial Troopers as a counter to Nightsisters (w/ Nest)
-  - Resistance (JTR) as a counter to Qi'ra L
+  - Resistance (JTR L) as a counter to Qi'ra L
   - Bounty Hunters (Jango L) counter to Qi'ra L
 
 - removed incorrect description for Imperial Troopers as a counter to First Order (KRU)
