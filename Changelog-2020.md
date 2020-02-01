@@ -1,0 +1,81 @@
+### January 31, 2020
+- added the following 3v3 counter strategies:
+  - Enfys Nest (solo) as a counter to Ewoks
+  - Galactic Republic as a counter to Separatist Droids
+  - Magma as a counter to Sith Triumvirate
+  - Rebels (CLS Trio) as a counter to Separatists (Nute L)
+  - Resistance (JTR L) as a counter to Bounty Hunters (Bossk L)
+  - Rex L as a counter to Separatist Droids
+  - Separatist Droids as a counter to Sith (Maul L)
+  - Sith Empire (w/o Malak) as a counter to Galactic Republic
+  - Sith Triumvirate as a counter to Geonosians
+- added the following 5v5 counter strategies:
+  - Geonosians as a counter to Bounty Hunters (Bossk L)
+  - Geonosians as a counter to First Order (KRU L)
+  - Jedi (Revan L) as a counter to Separatist Droids
+  - Magma as a counter to Sith Triumvirate
+  - Rebels (CLS L) as a counter to 501st (Gen. Skywalker L)
+  - Resistance (Heroes) as a counter to Galactic Republic
+  - Separatist Droids as a counter to 501st (Gen. Skywalker L)
+- added the following 3v3 counters:
+  - Ewoks as a counter to Rogue One (w/ Chaze)
+- added the following 5v5 counters:
+  - Geonosians as a counter to Nightsisters (Talzin L)
+  - Jedi (Revan L) as a counter to Nightsisters (Talzin L)
+  - Jedi (Revan L) as a counter to Rebels (CLS L)
+  - Jedi (Revan L) as a counter to Sith Triumvirate
+  - Rebels (CLS L) as a counter to Separatists (Nute L)
+  - Resistance (Heroes) as a counter to Geonosians
+  - Resistance (JTR L) as a counter to Separatists (Nute L)
+  - Sith Triumvirate as a counter to Bounty Hunters (Jango L)
+  - Sith Triumvirate as a counter to Clones (Shaak Ti L)
+- downgraded the following 5v5 counters from hard to soft:
+  - Geonosians as a counter to First Order (KRU L)
+- removed the following 5v5 counters:
+  - Enfys Nest (solo) as a counter to Rebels (CLS L)
+    - reason: With the power creep and lineup changes, this causes a time-out situation.  The CLS team will just stun your Nest until the match times out, essentially negating the purpose of attacking with her.
+- updated the following 5v5 counter strategies:
+  - EP L as a counter to Bounty Hunters (Bossk L)
+  - Geonosians as a counter to Bounty Hunters (Bossk L)
+  - Jedi (Bastila L) as a counter to Separatist Droids
+  - Resistance (JTR L) as a counter to Bounty Hunters (Bossk L)
+  - Sith Empire (w/ Malak) as a counter to Galactic Republic
+  - Wampa (solo) as a counter to Ewoks
+- upgraded the following 5v5 counters from soft to hard:
+  - Jedi (Bastila L) as a counter to Separatist Droids
+
+### January 4, 2020
+- added the following 3v3 counter strategies:
+  - Resistance (JTR L w/ Droids) as a counter to First Order (KRU L)
+- added the following 3v3 counters:
+  - Bounty Hunters (Bossk L w/ Boba and Cadd) as a counter to Galactic Republic (w/ Anakin and Ahsoka)
+  - EP L (w/ BSF and SET) as a counter to Galactic Republic 
+  - EP L (w/ BSF and SET) as a counter to Galactic Republic (w/ Anakin and Ahsoka)
+  - Galactic Republic as a counter to Clones (Shaak Ti L)
+  - Galactic Republic as a counter to Ewoks
+  - Galactic Republic (w/ Anakin and Ahsoka) as a counter to Clones (Shaak Ti L)
+  - Geonosians as a counter to Separatists (Nute L)
+  - Jawas as a counter to Geonosians
+  - Jedi (Revan L w/ Ahsoka and Shaak Ti) as a counter to Geonosians (GBA L w/ Poggle and GS)  **This is admittedly an outlier for both teams, but I thought it was worthy of adding since there is currently such little data for 3v3 battles**
+  - Imperial Troopers as a counter to Nightsisters (Asajj L)
+  - Nightsisters (Asajj L w/ Old Daka and Zombie) as a counter to Rebels (CLS Trio)
+  - Nightsisters (Asajj L w/ Old Daka and Zombie) as a counter to Sith Triumvirate
+  - Separatists (Nute L w/ Grievous) as a counter to Old Republic (Carth L)
+  - Qi'ra L (w/ Nest) as a counter to Rogue One (w/ Chaze)
+  - Rebels (Ackbar L) as a counter to Phoenix
+  - Rebels (CLS Trio) as a counter to 501st (Gen. Skywalker L)
+  - Resistance (Finn L) as a counter to Old Republic (Carth L w/ Mission Vao and Zaalbar)
+  - Thrawn L (w/ Shoretrooper and Death Trooper) as a counter to Old Republic (Carth L w/ Mission Vao and Zaalbar)
+- added the following 5v5 counters:
+  - Separatist Droids as a counter to 501st (Gen. Skywalker L)
+- corrected the following records:
+  - duplicate 3v3 record of Resistance (JTR L w/ Droids)
+- removed the following 3v3 counters:
+  - Imperial Troopers as a counter to Nightsisters (Talzin L)
+    - reason: With no healing, Plague stacks up quickly and wipes the team within a few turns.  Instead this team should be used for an Asajj led team.
+- made the following Discord changes:
+  - added 3v3 and 5v5 channels
+  - discontinued the welcome in the general-chat channel
+- updated counter descriptions for the following 5v5 counters:
+  - Resistance (JTR L) as a counter to Rebels (CLS L)
+    - reason: The strategy mentions R2-D2 as if he were in the main team, so I updated it to make it more explicit that he's a sub.  Also, I've updated the name of the CLS team from Rebels (CLS Quad) to Rebels (CLS L) since there is strategy regarding the CLS as a duo of only CLS and Han, a trio when adding Chewy, and a quad when adding C-3PO.
