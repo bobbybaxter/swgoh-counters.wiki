@@ -1,3 +1,31 @@
+### March 1, 2020
+- added the following 5v5 counter strategies:
+  - Clones (Shaak Ti L) as a counter to Nightsisters (Talzin L)
+  - Enfys Nest (solo) as a counter to Clones (Shaak Ti L)
+  - Geonosians as a counter to Jedi (Bastila L)
+  - Rebels (CLS L) as a counter to Separatists (Nute L)
+- added the following 5v5 counters:
+  - Geonosians as a counter to Separatists (Nute L w/ Nest)
+  - Jedi (Revan L) as a counter to Galactic Republic
+  - Jedi (Revan L) as a counter to Separatists (Nute L w/ Nest)
+- added the following 5v5 teams:
+  - Separatists (Nute L w/ Nest)
+- removed the following 5v5 counters:
+  - Rebels (CLS L) as a counter to to Nightsisters (w/ Nest)
+    - reason:  The stun and turn removal will lock Nest into a state of Damage Immunity that will cause you to time-out.
+- updated subs for the following 5v5 teams:
+  - Clones (Shaak Ti L)
+- updated the following 5v5 counter strategies:
+  - Enfys Nest (solo) as a counter to Ewoks
+    - description:  suggestion to add Princess Leia - very creative addition!
+  - Galactic Republic as a counter to Clones (Shaak Ti L)
+    - description:  added a caveat regarding Protection converting to Courage regarding Padmé's Always a Choice
+  - Jedi (Revan L) as a counter to Rebels (CLS L)
+  - Rebels (CLS L) as a counter to Sith Empire (w/ Malak)
+- updated toons for the following 5v5 teams:
+  - Separatists (Nute L)
+    - description: added Wat Tambor
+
 ### January 31, 2020
 - added the following 3v3 counter strategies:
   - Enfys Nest (solo) as a counter to Ewoks
