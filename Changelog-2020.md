@@ -2,17 +2,20 @@
 - added the following 5v5 counter strategies:
   - Clones (Shaak Ti L) as a counter to Nightsisters (Talzin L)
   - Enfys Nest (solo) as a counter to Clones (Shaak Ti L)
+  - First Order (Hux L) as a counter to Phoenix
   - Geonosians as a counter to Jedi (Bastila L)
   - Rebels (CLS L) as a counter to Separatists (Nute L)
 - added the following 5v5 counters:
   - Geonosians as a counter to Separatists (Nute L w/ Nest)
   - Jedi (Revan L) as a counter to Galactic Republic
   - Jedi (Revan L) as a counter to Separatists (Nute L w/ Nest)
-- added the following 5v5 teams:
-  - Separatists (Nute L w/ Nest)
+  - Separatist Droids (w/ Wat) as a counter to 501st (Gen. Skywalker L)
+  - Separatist Droids (w/ Wat) as a counter to Galactic Republic
 - removed the following 5v5 counters:
   - Rebels (CLS L) as a counter to to Nightsisters (w/ Nest)
     - reason:  The stun and turn removal will lock Nest into a state of Damage Immunity that will cause you to time-out.
+  - Resistance (JTR L) as a counter to Separatist Droids
+    - reason:  I couldn't find a reliable source or strategy for this counter.  All videos were against non-traditional Grievous-led teams
 - updated subs for the following 5v5 teams:
   - Clones (Shaak Ti L)
 - updated the following 5v5 counter strategies:
@@ -21,6 +24,7 @@
   - Galactic Republic as a counter to Clones (Shaak Ti L)
     - description:  added a caveat regarding Protection converting to Courage regarding Padmé's Always a Choice
   - Jedi (Revan L) as a counter to Rebels (CLS L)
+  - Nightsisters (Talzin L) as a counter to Old Republic (Carth L)
   - Rebels (CLS L) as a counter to Sith Empire (w/ Malak)
 - updated toons for the following 5v5 teams:
   - Separatists (Nute L)
