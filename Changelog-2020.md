@@ -1,3 +1,13 @@
+### March 17, 2020
+- added the following 5v5 counter strategies:
+  - Resistance (JTR L) as a counter to First Order (KRU L)
+- added the following 5v5 counters:
+  - Droids (Anti-Malak) as a counter to Nightsisters (Talzin L)
+  - Galactic Republic as a counter to Rebels (CLS L)
+  - Qi'ra L (Prepared Smugglers) as a counter to Phoenix
+  - Separatist Droids as a counter to Bounty Hunters (Bossk L)
+  - Separatist Droids as a counter to Bounty Hunters (Jango L)
+
 ### March 1, 2020
 - added the following 5v5 counter strategies:
   - Clones (Shaak Ti L) as a counter to Nightsisters (Talzin L)
