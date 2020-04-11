@@ -1,3 +1,75 @@
+### April 10, 2020
+- added the following 5v5 counter strategies:
+  - Separatist Droids as a counter to Geonosians
+  - Enfys Nest (Solo) as a counter to Jedi (Bastila L)
+- added the following 5v5 counters:
+  - 501st as a counter to Sith Empire (w/ Malak)
+  - Bounty Hunters (Bossk L) as a counter to Qi'ra L (w/ Nest and Zaalbar)
+  - Bounty Hunters (Jango L) as a counter to Geonosians
+  - Bounty Hunters (Jango L) as a counter to Qi'ra L (w/ Nest and Zaalbar)
+  - Clones (Shaak Ti L) as a counter to Rebels (CLS L)
+  - Clones (Shaak Ti L w/ JKA) as a counter to Sith Empire (w/ Malak)
+  - EP L as a counter to Bounty Hunters (Jango L)
+  - EP L as a counter to Clones (Shaak Ti L)
+  - EP L as a counter to Old Republic (Carth L)
+  - EP L as a counter to Rogue One
+  - EP L as a counter to Separatists (Nute L)
+  - Ewoks as a counter to Imperial Troopers
+  - First Order (KRU L) as a counter to Bounty Hunters (Jango L)
+  - First Order (KRU L) as a counter to Geonosians
+  - First Order (KRU L) as a counter to Old Republic (Carth L)
+  - Geonosians as a counter to Qi'ra L (w/ Nest and Zaalbar)
+  - Geonosians as a counter to Separatists (Nute L)
+  - Imperial Troopers as a counter to Phoenix
+  - Jedi (Bastila L) as a counter to Qi'ra L (w/ Nest and Zaalbar)
+  - Malak (Solo) as a counter to Old Republic (Carth L)
+  - Malak (Solo) as a counter to Rogue One
+  - Nightsisters (Talzin L) as a counter to Enfys Nest (Solo)
+  - Old Republic (Carth L) as a counter to Ewoks
+  - Old Republic (Carth L) as a counter to Resistance (JTR L)
+  - Old Republic (Carth L) as a counter to Rogue One
+  - Phoenix as a counter to Old Republic (Carth L)
+  - Separatists (Nute L) as a counter to Phoenix
+  - Sith Triumvirate as a counter to Qi'ra L (w/ Nest and Zaalbar)
+  - Sith Triumvirate as a counter Rebels (CLS L)
+  - Rebels (CLS L) as a counter to Qi'ra l (w/ Nest and Zaalbar)
+  - Resistance (Finn L) as a counter to Geonosians
+  - Resistance (JTR L) as a counter to Bounty Hunters (Jango L)
+  - Resistance (JTR L) as a counter to Enfys Nest (Solo)
+  - Resistance (JTR L) as a counter to Qi'ra L (w/ Nest and Zaalbar)
+  - Sith (Maul L) as a counter to Enfys Nest (Solo)
+  - Sith Triumvirate as a counter to Enfys Nest (Solo)
+  - Visas Marr as a counter to Enfys Nest (Solo)
+- downgraded the following counters from hard to soft:
+  - Enfys Nest (solo) as a counter to Jedi (Bastila L)
+- misc:
+  - changed the order of Clones (Shaak Ti L) counters
+  - changed the order of EP L counters
+  - changed the order of Ewoks counters
+  - changed the order of First Order (KRU L) counters
+  - changed the order of Imperial Troopers counters
+  - changed the order of Jedi (Bastila L) counters
+  - changed the order of Nightsisters (Talzin L) counters
+  - changed the order of Old Republic (Carth L) counters
+  - changed the order of Sith Empire (w/ Malak) counters
+  - changed the order of Sith Triumvirate counters 
+  - removed the duplicate counter of Geonosians as a counter to Nightsisters (Talzin L)
+- updated the following 5v5 counter strategies:
+  - EP L as a counter to Galactic Republic
+  - Nightsisters (Talzin L) as a counter to Separatist Droids
+  - Rebels (CLS L) as a counter to Separatist Droids
+  - Wampa (Solo) as a counter to Phoenix
+- updated the following general counter strategies:
+  - Enfys Nest (Solo)
+- updated the following teams:
+  - 501st - replaced Ahsoka Tano with ARC Trooper
+- upgraded the following 5v5 counters from soft to hard:
+  - Clones (Shaak Ti L) as a counter to Nightsisters (Talzin L)
+  - Imperial Troopers as a counter to Rogue One
+  - Rebels (CLS L) as a counter to Nightsisters (Talzin L)
+  - Rebels (CLS L) as a counter to Sith Triumvirate
+  - Sith Triumvirate as a counter to Clones (Shaak Ti L)
+
 ### March 17, 2020
 - added the following 5v5 counter strategies:
   - Resistance (JTR L) as a counter to First Order (KRU L)
