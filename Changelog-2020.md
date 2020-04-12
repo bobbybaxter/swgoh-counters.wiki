@@ -1,3 +1,12 @@
+### April 11, 2020
+- added the following 5v5 counter strategies:
+  - Imperial Troopers as a counter to Old Republic (Carth L)
+  - Clones (Shaak Ti L) as a counter to Sith Triumvirate
+- added the following 5v5 counters:
+  - EP L as a counter to Enfys Nest (Solo)
+- downgraded the following counters from hard to soft:
+  - Geonosians as a counter to Bounty Hunters (Jango L)
+
 ### April 10, 2020
 - added the following 5v5 counter strategies:
   - Separatist Droids as a counter to Geonosians
