@@ -1,3 +1,17 @@
+### May 11, 2020
+- added the following 5v5 counter strategies:
+  - Bounty Hunters (Jango L) as a counter to EP L
+  - Jedi (Revan L) as a counter to Separatist Droids
+  - Nightsisters (Talzin L) as a counter to First Order (KRU L)
+- added the following 5v5 counters:
+  - Nightsisters (Asajj L) as a counter to Jedi (Bastila L)
+  - Nightsisters (Asajj L) as a counter to Nightsisters (Talzin L)
+  - Resistance (Heroes) as a counter to Sith Empire (w/ Malak)
+- removed the following counters:
+  - Rey (Jedi Training) as a counter to Clones (Shaak Ti L)
+- updated the following counter strategies:
+  - Enfys Nest (solo) as a counter to Ewoks
+
 ### April 11, 2020
 - added the following 5v5 counter strategies:
   - Imperial Troopers as a counter to Old Republic (Carth L)
