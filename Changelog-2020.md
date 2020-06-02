@@ -1,3 +1,34 @@
+### June 2, 2020
+- added the following 3v3 counter strategies:
+  - Empire (Thrawn L) as a counter to Darth Vader L
+  - First Order (KRU L) as a counter to Bounty Hunters (Bossk L)
+  - Rebels (CLS Trio) as a counter to 501st (Gen. Skywalker L)
+  - Rebels (CLS Trio) as a counter to Jedi (Revan L)
+- added the following 3v3 counters:
+  - Clones (Shaak Ti L) as a counter to Nightsisters (Asajj L)
+  - EP L (w/ BSF and Thrawn) as a counter to Geonosians
+  - EP L (w/ BSF and Thrawn) as a counter to Separatist Droids
+  - Geonosians as a counter to Bounty Hunters (Bossk L)
+  - Jedi (Revan L) as a counter to Clones (Shaak Ti L)
+  - Nightsisters (Asajj L) as a counter to Geonosians
+  - Rebels (Farmboy L) as a counter to Jawas
+  - Rebels (Wiggs) as a counter to Jawas
+  - Resistance (Heroes) as a counter to EP L (w/ Malak)
+  - Separatist Droids as a counter to Jedi (Bastila L)
+  - Separatist Droids (w/ HK-47 and Droideka) as a counter to First Order (KRU L)
+  - Sith Duumvirate as a counter to Galactic Republic
+  - Sith Duumvirate as a counter to EP L (w/ Malak)
+  - Sith Empire (w/ Malak) as a counter to First Order (KRU L)
+- added the following 5v5 counter strategies:
+  - Old Republic (Carth L) as a counter to Resistance (JTR L)
+- added the following 5v5 counters:
+  - Resistance (JTR L) as a counter to Geonosians
+  - Sith Empire (w/ Malak) as a counter to Jedi (Revan L)
+- updated the following 3v3 counter strategies:
+  - Sith Empire (w/o Malak) as a counter to Galactic Republic
+- updated the following 5v5 counter strategies:
+  - Rebels (CLS L) as a counter to Sith Empire (w/ Malak)
+
 ### May 11, 2020
 - added the following 5v5 counter strategies:
   - Bounty Hunters (Jango L) as a counter to EP L
