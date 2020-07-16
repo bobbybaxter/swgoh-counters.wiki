@@ -47,6 +47,9 @@
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/o Malak)
   - Jedi (Revan L) as a counter to Nightsisters (Talzin L)
   - Jedi (Revan L w/ Hoda) as a counter to Nightsisters (Talzin L)
+  - Jedi (Revan L w/ Thrawn) Rey-Killer as a counter to Resistance (Rey L)
+  - Jedi (Revan L w/ Thrawn) Rey-Killer as a counter to Resistance (Rey L w/ Malak)
+  - Jedi (Revan L w/ Wat) Rey-Killer as a counter to Resistance (Rey L)
   - Nightsisters (Daka L w/ Talia) as a counter to Separatist Droids
   - Qi'ra L (w/ Nest and Young Han) as a counter to Bounty Hunters (Bossk L)
   - Rebels (CLS L) as a counter to Separatists (Nute L w/ Nest)
@@ -61,6 +64,9 @@
   - Jedi (Revan L) as a counter to Separatists (Nute L w/ Nest)
   - Jedi (Revan L w/ Hoda) as a counter to Jedi (Revan L)
   - Jedi (Revan L w/ Hoda) as a counter to Nightsisters (Talzin L)
+  - Jedi (Revan L w/ Thrawn) Rey-Killer as a counter to Resistance (Rey L w/ Malak)
+  - Jedi (Revan L w/ Thrawn) Rey-Killer as a counter to Resistance (Rey L)
+  - Jedi (Revan L w/ Wat) Rey-Killer as a counter to Resistance (Rey L)
   - Nightsisters (Daka L w/ Talia) as a counter to Separatist Droids
   - Nightsisters (Talzin L) as a counter to Separatists (Nute L w/ Nest)
   - Qi'ra L (w/ Nest and Young Han) as a counter to Bounty Hunters (Bossk L)
