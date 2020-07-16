@@ -1,3 +1,84 @@
+### July 16, 2020
+- added a note regarding the Darth Vader rework to the following counters:
+  - Bounty Hunters (Bossk L)
+  - Bounty Hunters (Jango L)
+  - Clones (Shaak Ti L)
+  - Imperial Troopers
+  - Jedi (Bastila L)
+  - Rebels (CLS L)
+  - Resistance (JTR L)
+  - Rex L
+
+- added the following 3v3 counters:
+  - EP L as a counter to Old Republic (Carth L)
+  - (provisional) EP L (w/ BSF and Thrawn) as a counter to Resistance (Finn L)
+  - Jedi (Bastila L w/ Ezra and Hoda) as a counter to Old Republic (Carth L)
+  - (provisional) Jedi (Bastila L w/ Ezra and Hoda) as a counter to Resistance (Finn L)
+  - (provisional) Nightsisters (Dooku L) as a counter to Resistance (Finn L)
+  - Wat L (w/ Sun Fac and Wampa) as a counter to Bounty Hunters (Bossk L)
+
+- added the following 3v3 counter strategies:
+  - Wat L (w/ Sun Fac and Wampa) as a counter to Bounty Hunters (Bossk L)
+
+- added the following 3v3 descriptions:
+  - 501st (Gen. Skywalker L)
+  - Bounty Hunters (Bossk L)
+  - Clones (Shaak Ti L)
+  - Darth Vader L
+  - Enfys Nest (solo)
+  - EP L
+  - EP L (w/ Malak)
+
+- added the following 3v3 general counter strategies:
+  - 501st (Gen. Skywalker L)
+  - Bounty Hunters (Bossk L)
+  - Darth Vader L
+  - EP L
+  - EP L (w/ Malak)
+
+- added the following 5v5 counter strategies:
+  - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/ Malak)
+  - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/o Malak)
+  - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Bossk L)
+  - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Jango L)
+
+- added the following 5v5 counters:
+  - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/ Malak)
+  - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/o Malak)
+  - Galactic Republic as a counter to Nightsisters (Talzin L)
+  - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Bossk L)
+  - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Jango L)
+
+- added the following 5v5 descriptions:
+  - Bounty Hunters (Jango L)
+  - Enfys Nest (solo)
+
+- added the following 5v5 general counter strategies:
+
+- removed the following 5v5 counters:
+  - Nightsisters (Talzin L) as a counter to EP L
+    - description: received suggestion from a source that ran NS (Talzin L) in arena until Revan/Malak.  also, the Darth Vader rework makes this even more credible.
+
+- updated the following 3v3 descriptions:
+
+- updated the following 3v3 general counter strategies:
+  - Clones (Shaak Ti L)
+  - Enfys Nest (solo)
+
+- updated the following 5v5 descriptions:
+  - 501st (Gen. Skywalker L)
+  - Bounty Hunters (Bossk L)
+  - Clones (Shaak Ti L)
+  - EP L
+
+- updated the following 5v5 general counter strategies:
+  - 501st (Gen. Skywalker L)
+  - Bounty Hunters (Bossk L)
+  - Bounty Hunters (Jango L)
+  - Clones (Shaak Ti L)
+  - Enfys Nest (solo)
+  - EP L
+
 ### June 2, 2020
 - added the following 3v3 counter strategies:
   - Empire (Thrawn L) as a counter to Darth Vader L
