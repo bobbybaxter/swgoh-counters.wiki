@@ -9,6 +9,10 @@
   - Resistance (JTR L)
   - Rex L
 
+- added the following 3v3 counter strategies:
+  - Bounty Hunters (Dengar L w/ Mando and Greef) as a counter to First Order (KRU L)
+  - Wat L (w/ Sun Fac and Wampa) as a counter to Bounty Hunters (Bossk L)
+
 - added the following 3v3 counters:
   - 501st (Gen. Skywalker L w/ Fives & Echo) as a counter to First Order (KRU L w/ SLKR)
   - Bounty Hunters (Dengar L w/ Mando and Greef) as a counter to First Order (KRU L)
@@ -21,10 +25,6 @@
   - Jedi (Bastila L w/ Ezra and Hoda) as a counter to Resistance (Finn L) (provisional) 
   - Nightsisters (Dooku L) as a counter to Resistance (Finn L) (provisional) 
   - Sith Empire (w/o Malak) as a counter to Resistance (JTR L)
-  - Wat L (w/ Sun Fac and Wampa) as a counter to Bounty Hunters (Bossk L)
-
-- added the following 3v3 counter strategies:
-  - Bounty Hunters (Dengar L w/ Mando and Greef) as a counter to First Order (KRU L)
   - Wat L (w/ Sun Fac and Wampa) as a counter to Bounty Hunters (Bossk L)
 
 - added the following 3v3 descriptions:
