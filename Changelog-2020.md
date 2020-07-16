@@ -87,13 +87,9 @@
   - Bounty Hunters (Jango L)
   - Enfys Nest (solo)
 
-- added the following 5v5 general counter strategies:
-
 - removed the following 5v5 counters:
   - Nightsisters (Talzin L) as a counter to EP L
     - description: received suggestion from a source that ran NS (Talzin L) in arena until Revan/Malak.  also, the Darth Vader rework makes this even more credible.
-
-- updated the following 3v3 descriptions:
 
 - updated the following 3v3 general counter strategies:
   - Clones (Shaak Ti L)
