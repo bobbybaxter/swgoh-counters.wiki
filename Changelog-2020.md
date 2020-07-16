@@ -14,6 +14,7 @@
   - EP L as a counter to Old Republic (Carth L)
   - EP L (w/ BSF and Thrawn) as a counter to Resistance (Finn L) (provisional) 
   - First Order (Hux L) as a counter to Bounty Hunters (Bossk L)
+  - First Order (KRU L) as a counter to Old Republic (Carth L w/ Mission Vao and Zaalbar)
   - Galactic Republic as a counter to Resistance (JTR L)
   - Jedi (Bastila L w/ Ezra and Hoda) as a counter to Old Republic (Carth L)
   - Jedi (Bastila L w/ Ezra and Hoda) as a counter to Resistance (Finn L) (provisional) 
