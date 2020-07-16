@@ -10,6 +10,7 @@
   - Rex L
 
 - added the following 3v3 counters:
+  - 501st (Gen. Skywalker L w/ Fives & Echo) as a counter to First Order (KRU L w/ SLKR)
   - Bounty Hunters (Dengar L w/ Mando and Greef) as a counter to First Order (KRU L)
   - EP L as a counter to Old Republic (Carth L)
   - EP L (w/ BSF and Thrawn) as a counter to Resistance (Finn L) (provisional) 
@@ -43,6 +44,7 @@
   - EP L (w/ Malak)
 
 - added the following 5v5 counter strategies:
+  - 501st (Gen. Skywalker L w/ Echo) as a counter to First Order (SLKR L)
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/ Malak)
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/o Malak)
   - Jedi (Revan L) as a counter to Nightsisters (Talzin L)
@@ -55,12 +57,16 @@
   - Rebels (CLS L) as a counter to Separatists (Nute L w/ Nest)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Bossk L)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Jango L)
+  - Sith Empire Rey-Killer as a counter to Resistance (Rey L)
   - Sith Triumvirate as a counter to Separatists (Nute L w/ Nest)
 
 - added the following 5v5 counters:
+  - 501st (Gen. Skywalker L w/ Echo) as a counter to First Order (SLKR L)
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/ Malak)
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/o Malak)
+  - First Order (SLKR L) as a counter to Separatists (Rey L)
   - Galactic Republic as a counter to Nightsisters (Talzin L)
+  - Galactic Republic SLKR-Killer as a counter to First Order (SLKR L)
   - Jedi (Revan L) as a counter to Separatists (Nute L w/ Nest)
   - Jedi (Revan L w/ Hoda) as a counter to Jedi (Revan L)
   - Jedi (Revan L w/ Hoda) as a counter to Nightsisters (Talzin L)
@@ -73,6 +79,8 @@
   - Rebels (CLS L) as a counter to Separatists (Nute L w/ Nest)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Bossk L)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Jango L)
+  - Sith Empire Rey-Killer as a counter to Resistance (Rey L)
+  - Sith Empire (w/ Malak & Thrawn) as a counter to First Order (SLKR L)
   - Sith Triumvirate as a counter to Separatists (Nute L w/ Nest)
 
 - added the following 5v5 descriptions:
