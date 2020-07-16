@@ -10,14 +10,19 @@
   - Rex L
 
 - added the following 3v3 counters:
+  - Bounty Hunters (Dengar L w/ Mando and Greef) as a counter to First Order (KRU L)
   - EP L as a counter to Old Republic (Carth L)
-  - (provisional) EP L (w/ BSF and Thrawn) as a counter to Resistance (Finn L)
+  - EP L (w/ BSF and Thrawn) as a counter to Resistance (Finn L) (provisional) 
+  - First Order (Hux L) as a counter to Bounty Hunters (Bossk L)
+  - Galactic Republic as a counter to Resistance (JTR L)
   - Jedi (Bastila L w/ Ezra and Hoda) as a counter to Old Republic (Carth L)
-  - (provisional) Jedi (Bastila L w/ Ezra and Hoda) as a counter to Resistance (Finn L)
-  - (provisional) Nightsisters (Dooku L) as a counter to Resistance (Finn L)
+  - Jedi (Bastila L w/ Ezra and Hoda) as a counter to Resistance (Finn L) (provisional) 
+  - Nightsisters (Dooku L) as a counter to Resistance (Finn L) (provisional) 
+  - Sith Empire (w/o Malak) as a counter to Resistance (JTR L)
   - Wat L (w/ Sun Fac and Wampa) as a counter to Bounty Hunters (Bossk L)
 
 - added the following 3v3 counter strategies:
+  - Bounty Hunters (Dengar L w/ Mando and Greef) as a counter to First Order (KRU L)
   - Wat L (w/ Sun Fac and Wampa) as a counter to Bounty Hunters (Bossk L)
 
 - added the following 3v3 descriptions:
@@ -39,15 +44,29 @@
 - added the following 5v5 counter strategies:
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/ Malak)
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/o Malak)
+  - Jedi (Revan L) as a counter to Nightsisters (Talzin L)
+  - Jedi (Revan L w/ Hoda) as a counter to Nightsisters (Talzin L)
+  - Nightsisters (Daka L w/ Talia) as a counter to Separatist Droids
+  - Qi'ra L (w/ Nest and Young Han) as a counter to Bounty Hunters (Bossk L)
+  - Rebels (CLS L) as a counter to Separatists (Nute L w/ Nest)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Bossk L)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Jango L)
+  - Sith Triumvirate as a counter to Separatists (Nute L w/ Nest)
 
 - added the following 5v5 counters:
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/ Malak)
   - EP L (w/ Shoretrooper) as a counter to Sith Empire (w/o Malak)
   - Galactic Republic as a counter to Nightsisters (Talzin L)
+  - Jedi (Revan L) as a counter to Separatists (Nute L w/ Nest)
+  - Jedi (Revan L w/ Hoda) as a counter to Jedi (Revan L)
+  - Jedi (Revan L w/ Hoda) as a counter to Nightsisters (Talzin L)
+  - Nightsisters (Daka L w/ Talia) as a counter to Separatist Droids
+  - Nightsisters (Talzin L) as a counter to Separatists (Nute L w/ Nest)
+  - Qi'ra L (w/ Nest and Young Han) as a counter to Bounty Hunters (Bossk L)
+  - Rebels (CLS L) as a counter to Separatists (Nute L w/ Nest)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Bossk L)
   - Separatists (Nute w/ Nest) as a counter to Bounty Hunters (Jango L)
+  - Sith Triumvirate as a counter to Separatists (Nute L w/ Nest)
 
 - added the following 5v5 descriptions:
   - Bounty Hunters (Jango L)
@@ -65,6 +84,14 @@
   - Clones (Shaak Ti L)
   - Enfys Nest (solo)
 
+- updated the following 5v5 counter strategies:
+  - First Order (KRU L w/ Sith Trooper) as a counter to Geonosians
+  - Rebels (CLS L) as a counter to Separatists (Nute L)
+
+- updated the following 5v5 counters:
+  - First Order (KRU L w/ Sith Trooper) as a counter to Geonosians
+    - description:  the counter team was previously First Order (KRU L), which doesn't inherently include Sith Trooper and the description mentioned that Sith Trooper was required.  i've created a dedicated team for this counter for the sake of clarity
+
 - updated the following 5v5 descriptions:
   - 501st (Gen. Skywalker L)
   - Bounty Hunters (Bossk L)
@@ -78,6 +105,9 @@
   - Clones (Shaak Ti L)
   - Enfys Nest (solo)
   - EP L
+
+- updated the following substitutions:
+  - Qi'ra L (w/ Nest and Zaalbar)
 
 ### June 2, 2020
 - added the following 3v3 counter strategies:
