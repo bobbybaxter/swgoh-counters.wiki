@@ -8,5 +8,6 @@ In the past, counter team reference guides have been provided via Discord bots, 
 - [Patreon](http://patreon.com/saiastrange) - Not only does it help keep the site alive, but even the lowest level Patron has the ability to update content on the site!
 
 ## Looking for support?
+- [FAQ](https://github.com/bobbybaxter/swgoh-counters/wiki/Frequently-Asked-Questions-(FAQ)) - make sure to check the frequently asked questions before submitting a quetion
 - [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSetDRLSGQHCNcw1iCKhNbmouBiOg1dseSBERJNGR5OORFx-lQ/viewform?usp=sf_link) - regarding bugs, questions, or suggestions
 - [Discord](https://discord.gg/eCnE48h) - for discussions regarding the site or to ask the community about any counters or squads you don't see listed
