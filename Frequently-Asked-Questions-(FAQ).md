@@ -3,6 +3,8 @@
 3. What is the difference between Normal View and Reverse View?
 4. What do all of the pretty colors and pictures mean?
 
+***
+
 1. How do I access Patron benefits on `swgohcounters.com`?
     - Log into `swgohcounters.com` (IMPORTANT: you must use the same email address you used to support the site on Patreon!)
     - Click on **Account** in the top bar
