@@ -10,3 +10,7 @@
       - Input your ally code
       - Link your Patreon Account
     - When your guild mates sign into `swgohcounters.com` and input their ally code, and they'll gain access to all counters and reverse counters
+
+3. What is the difference between Normal View and Reverse View?
+    - In Normal View, your opponent is on the left and the available counters to use are on the right.  This is the classic way of using the site.  You see an opponent in game, then you look it up in Normal View to compare your roster with the available counters.
+    - In Reverse View, your squad is on the left and all of the squads it's able to counter are on the right.  This view is useful when you have a squad in mind and want to check which teams you may be able to counter with it.
