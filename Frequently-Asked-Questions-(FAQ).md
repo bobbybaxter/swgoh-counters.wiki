@@ -4,7 +4,7 @@
     - Click the **Link Patreon** button on the Account Details page
     - At the popup, sign in to Patreon and select **Agree** (NOTE: you may need to log out of Patreon before this step, if you're already logged into Patreon with a different Patreon account.)
 
-2. How does the Aurodium Tier guild benefits work?
+2. How do the Aurodium Tier guild benefits work?
     - As a Patron that pledges to this tier, you must:
       - Sign into `swgohcounters.com` 
       - Input your ally code
