@@ -31,4 +31,4 @@
 ![Counters Guide 2](https://raw.githubusercontent.com/bobbybaxter/swgoh-counters/master/src/assets/CountersGuide2.png)
 
 5. Where do you get your data?
-    - All stats shown on the site and Discord bot come from the GAC data provided by [swgoh.gg](https://swgoh.gg).
+    - All stats shown on the site and Discord bot come from GAC data provided by [swgoh.gg](https://swgoh.gg).
