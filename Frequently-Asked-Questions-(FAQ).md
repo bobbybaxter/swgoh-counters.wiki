@@ -2,6 +2,7 @@
 2. How do the Aurodium Tier guild benefits work?
 3. What is the difference between Normal View and Reverse View?
 4. What do all of the pretty colors and pictures mean?
+5. Where do you get your data?
 
 ***
 
@@ -12,7 +13,7 @@
     - At the popup, sign in to Patreon and select **Agree** (NOTE: you may need to log out of Patreon before this step, if you're already logged into Patreon with a different Patreon account.)
 
 
-2. How do the Aurodium Tier guild benefits work?
+2. How do the Chromium and Aurodium Tier guild benefits work?
     - As a Patron that pledges to this tier, you must:
       - Sign into `swgohcounters.com` 
       - Input your ally code
@@ -28,3 +29,6 @@
 4. What do all of the pretty colors and pictures mean?
 ![Counters Guide 1](https://raw.githubusercontent.com/bobbybaxter/swgoh-counters/master/src/assets/CountersGuide1.png)
 ![Counters Guide 2](https://raw.githubusercontent.com/bobbybaxter/swgoh-counters/master/src/assets/CountersGuide2.png)
+
+5. Where do you get your data?
+    - Any stats shown on the site come from the GAC data provided by [swgoh.gg](https://swgoh.gg).
