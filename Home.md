@@ -1,3 +1,5 @@
+> NOTE: In light of the news that swgoh.gg has discontinued their public API, I'm forced to discontinue support for swgohcounters.com.  The site will stay up as long as the Google Ads can pay for the site; however, I will not be able to continue updating it.  Thank you so much for your support over the years!
+
 ## What is SWGOH Counters?
 A counter team reference guide for the mobile game Star Wars: Galaxy of Heroes.
 
